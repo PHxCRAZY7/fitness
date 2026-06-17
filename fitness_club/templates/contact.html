@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section section-intro">
+    <div class="container contact-grid">
+        <div class="contact-info-card">
+            <div class="section-header">
+                <p class="eyebrow">Контакты</p>
+                <h2>Свяжитесь с нами</h2>
+            </div>
+            <p class="section-description">Оставьте заявку, и мы подберем лучший фитнес-план и персональную программу тренировок.</p>
+            <div class="contact-details">
+                <div>
+                    <h4>Адрес</h4>
+                    <p>Москва, ул. Спортивная 12, этаж 3</p>
+                </div>
+                <div>
+                    <h4>Телефон</h4>
+                    <p>+7 495 123-45-67</p>
+                </div>
+                <div>
+                    <h4>Email</h4>
+                    <p>hello@fitnessclub.ru</p>
+                </div>
+            </div>
+        </div>
+        <form class="contact-form" action="#" method="post">
+            <label>
+                Имя
+                <input type="text" name="name" placeholder="Ваше имя">
+            </label>
+            <label>
+                Email
+                <input type="email" name="email" placeholder="mail@example.com">
+            </label>
+            <label>
+                Сообщение
+                <textarea name="message" rows="6" placeholder="Расскажите о ваших целях"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Отправить сообщение</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

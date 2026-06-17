@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Fitness Club</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="container header-inner">
+                <div class="brand">
+                    <span class="logo-mark">F</span>
+                    <div>
+                        <p class="brand-name">Fitness Club</p>
+                        <p class="brand-caption">Premium training</p>
+                    </div>
+                </div>
+                <nav class="site-nav">
+                    <a href="/">Главная</a>
+                    <a href="/programs">Программы</a>
+                    <a href="/trainers">Тренеры</a>
+                    <a href="/pricing">Тарифы</a>
+                    <a href="/contact">Контакты</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            {% block content %}{% endblock %}
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <div>
+                    <h3>Fitness Club</h3>
+                    <p>Премиум-зал для сильных решений. Твой прогресс начинается здесь.</p>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <p>Москва, ул. Спортивная 12</p>
+                    <p>+7 495 123-45-67</p>
+                    <p>hello@fitnessclub.ru</p>
+                </div>
+                <div>
+                    <h4>О клубе</h4>
+                    <p>Современные залы, профессиональные тренеры и индивидуальный подход.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Fitness Club. Все права защищены.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

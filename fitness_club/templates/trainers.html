@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section section-intro">
+    <div class="container">
+        <div class="section-header">
+            <p class="eyebrow">Тренеры</p>
+            <h2>Команда профессионалов</h2>
+        </div>
+        <p class="section-description">Наши тренеры создают тренировочный процесс по стандартам элитного фитнеса и помогают формировать тело без компромиссов.</p>
+        <div class="cards-grid trainers-grid">
+            {% for trainer in trainers %}
+            <article class="trainer-card">
+                <div class="card-media">
+                    <img src="{{ url_for('static', filename='images/' + trainer.image) }}" alt="{{ trainer.name }}">
+                </div>
+                <div class="card-body">
+                    <h3>{{ trainer.name }}</h3>
+                    <p class="trainer-role">{{ trainer.specialty }}</p>
+                    <p class="trainer-experience">Опыт: {{ trainer.experience }}</p>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

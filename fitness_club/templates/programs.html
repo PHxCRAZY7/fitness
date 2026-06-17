@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section section-intro">
+    <div class="container">
+        <div class="section-header">
+            <p class="eyebrow">Программы</p>
+            <h2>Залы и занятия в стиле premium</h2>
+        </div>
+        <p class="section-description">Выберите программу, которая подходит именно вам. Мы предлагаем сбалансированные тренировки для силы, выносливости и гармонии.</p>
+        <div class="cards-grid">
+            {% for program in programs %}
+            <article class="program-card">
+                <div class="card-media">
+                    <img src="{{ url_for('static', filename='images/' + program.image) }}" alt="{{ program.title }}">
+                </div>
+                <div class="card-body">
+                    <h3>{{ program.title }}</h3>
+                    <p>{{ program.description }}</p>
+                    <p class="card-price">{{ program.price }}</p>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="section section-intro">
+    <div class="container">
+        <div class="section-header">
+            <p class="eyebrow">Тарифы</p>
+            <h2>Цены, которые работают на результат</h2>
+        </div>
+        <p class="section-description">Выберите тарифный план с учетом вашей активности и желаемого уровня обслуживания.</p>
+        <div class="pricing-grid">
+            {% for plan in plans %}
+            <article class="pricing-card{% if plan.highlight %} pricing-card-highlight{% endif %}">
+                <h3>{{ plan.title }}</h3>
+                <p class="plan-price">{{ plan.price }}</p>
+                <ul>
+                    {% for detail in plan.details %}
+                    <li>{{ detail }}</li>
+                    {% endfor %}
+                </ul>
+                <a class="btn btn-outline" href="/contact">Выбрать</a>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}
